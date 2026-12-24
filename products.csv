@@ -1,0 +1,5 @@
+product_id,name,category,price,quantity,rating
+1,Laptop,Electronics,45000,5,4.5
+2,Mobile,Electronics,18000,10,4.2
+3,Notebook,Stationery,50,30,4.0
+

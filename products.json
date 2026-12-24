@@ -1,0 +1,27 @@
+
+[
+  {
+    "product_id": 1,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 45000,
+    "quantity": 5,
+    "rating": 4.5
+  },
+  {
+    "product_id": 2,
+    "name": "Mobile",
+    "category": "Electronics",
+    "price": 18000,
+    "quantity": 10,
+    "rating": 4.2
+  },
+  {
+    "product_id": 3,
+    "name": "Notebook",
+    "category": "Stationery",
+    "price": 50,
+    "quantity": 30,
+    "rating": 4.0
+  }
+]
